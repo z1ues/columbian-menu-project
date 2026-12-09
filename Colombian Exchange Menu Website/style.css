@@ -1,0 +1,69 @@
+* {
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+.siteName {
+  float: left;
+          background: rgb(43, 45, 46);
+          padding: 10px;
+          margin-left: 10px;
+          font-size: 30px;
+        }
+
+ul {
+  align-items: center;
+  list-style-type: none;
+
+  overflow: hidden;
+  background-color: #2b2b2b;
+}
+
+ul li {
+  
+  align-items: center;
+  float: left;
+}
+
+ul li a {
+  
+  align-items: center;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 34px 24px;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+ul {
+   display: flex;             
+  justify-content: center;   
+  align-items: center;      
+  gap: 20px;               
+  
+  list-style: none;          
+  margin: 0;                 
+  padding: 0;     
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+
+#alert {
+  background-color: rgba(255, 77, 77, 0.397);
+}
+
+#first {
+  background-color: rgb(33, 32, 36);
+  padding: 400px, 500px;
+  color: white;
+}
